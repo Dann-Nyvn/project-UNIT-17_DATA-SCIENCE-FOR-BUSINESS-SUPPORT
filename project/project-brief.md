@@ -1,7 +1,7 @@
 # Project brief: ¿Qué hace que un éxito dure? Permanencia en lista para el equipo de A&R de un sello discográfico
 
 **Autor:** Daniel Veneros  
-**Entregable:** 1  
+**AB:**   
 
 ---
 
